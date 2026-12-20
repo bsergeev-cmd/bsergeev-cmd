@@ -35,4 +35,4 @@
 - 18.12.2026 (`04-bash-healthcheck.md`) - первый Bash-скрипт `health.sh` для проверки диска, UFW и портов, запуск командой `health` через символическую ссылку
 
 Отдельные эксперименты на Windows:
-- 20.12.2026 ([local-llm-lab.md](./local-llm-lab.md)) - поднял локальную LLM (`Gemma 4 E4B` на CUDA 12 / GTX 1660 Ti), настроил контекст и KV-кэш под 6 ГБ VRAM и закрыл выход в сеть через Kaspersky Standard
+- 20.12.2026 ([local-llm-lab.md](./local-llm-lab.md)) - запустил локальную нейросеть (`Gemma 4 E4B` на GTX 1660 Ti), настроил память под 6 ГБ VRAM и закрыл программе интернет через Kaspersky
